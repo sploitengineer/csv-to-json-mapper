@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome">
-  <img src="https://img.shields.io/badge/Vercel-Ready-black?logo=vercel" alt="Vercel">
+  <img src="https://img.shields.io/badge/Vercel-black?logo=vercel" alt="Vercel">
 </p>
 
 <p align="center">
@@ -28,32 +28,7 @@
 
 ## 🚀 Quick Start
 
-### Option 1: Use Hosted Version
-Visit the live site: **[your-app.vercel.app](https://your-app.vercel.app)** *(update after deployment)*
-
-### Option 2: Run Locally
-Simply open `index.html` in your browser — no server needed!
-
-```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/csv-to-json-mapper.git
-
-# Open in browser
-start index.html   # Windows
-open index.html    # macOS
-xdg-open index.html # Linux
-```
-
-### Option 3: Deploy to Vercel
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/csv-to-json-mapper)
-
-Or manually:
-1. Push this repo to GitHub
-2. Go to [vercel.com](https://vercel.com)
-3. Import your repository
-4. Deploy (no configuration needed!)
-
+Visit the live site: **[your-app.vercel.app](https://your-app.vercel.app)**
 ---
 
 ## 📖 Usage
@@ -112,24 +87,6 @@ Or manually:
 - **[PapaParse](https://www.papaparse.com/)** — Fast CSV parsing
 - **[SheetJS](https://sheetjs.com/)** — Excel file support
 - **[Font Awesome](https://fontawesome.com/)** — Beautiful icons
-
----
-
-## 📦 GitHub Details
-
-**Recommended Repo Name:** `csv-to-json-mapper`
-
-**Suggested Description:**
-> 🔄 A free, privacy-first web tool to convert CSV and Excel files to JSON. Map columns, preview your data, and download — all in your browser. No uploads required.
-
-**Topics/Tags:**
-`csv` `json` `converter` `excel` `xlsx` `data-conversion` `privacy` `frontend` `javascript` `vercel`
-
----
-
-## 📄 License
-
-MIT License — feel free to use, modify, and distribute!
 
 ---
 
