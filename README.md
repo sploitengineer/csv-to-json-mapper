@@ -1,9 +1,8 @@
 # 🔄 CSV/Excel to JSON Mapper
 
 <p align="center">
-  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License">
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome">
-  <img src="https://img.shields.io/badge/Vercel-Ready-black?logo=vercel" alt="Vercel Ready">
+  <img src="https://img.shields.io/badge/Vercel-Ready-black?logo=vercel" alt="Vercel">
 </p>
 
 <p align="center">
